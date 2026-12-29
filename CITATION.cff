@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
-title: "Ukraine MFO Market Index 2026 (Q4 2026) — IziPozika Open Financial Dataset"
-version: "1.0.0"
-date-released: 2026-11-17
+title: "Ukraine MFO Market Index 2027 (Q1 2027) — IziPozika Open Financial Dataset"
+version: "2.0.0"
+date-released: 2026-12-17
 license: CC-BY-4.0
-url: "https://izipozika.com.ua/research/mfo-market-index-2026"
+url: "https://izipozika.com.ua/research/mfo-market-index-2027"
 authors:
   - family-names: "Koval"
     given-names: "Oleksandr"
